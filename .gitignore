@@ -1,0 +1,18 @@
+# Terraform working files and state (state can contain account details)
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
+
+# Your personal values
+terraform.tfvars
+*.auto.tfvars
+
+# Built Lambda package
+lambda/handler.zip
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/

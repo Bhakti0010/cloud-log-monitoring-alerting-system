@@ -1,0 +1,10 @@
+# Copy this file to terraform.tfvars and fill in your own values.
+# terraform.tfvars is ignored by Git so your details are never published.
+vpc_id      = "vpc-xxxxxxxxxxxxxxxxx"
+subnet_id   = "subnet-xxxxxxxxxxxxxxxxx"
+my_ip_cidr  = "203.0.113.10/32"
+alert_email = "you@example.com"
+
+# Optional: the default region is ap-northeast-3 (Osaka).
+# If you use another region, set it here and use a VPC/subnet from that region.
+# region = "ap-south-1"
